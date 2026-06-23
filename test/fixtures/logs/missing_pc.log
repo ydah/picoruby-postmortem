@@ -1,0 +1,6 @@
+---PICORUBY-FAULT-V1-START---
+kind=HardFault
+lr=0x10000045 xpsr=0x21000000
+stack_base=0x20041e28 stack_words=1
+stack[000]=0x10000069
+---PICORUBY-FAULT-V1-END---

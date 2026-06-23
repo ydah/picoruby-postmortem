@@ -1,0 +1,28 @@
+boot...
+---PICORUBY-FAULT-V1-START---
+kind=HardFault
+board=pico2_w
+chip=RP2350
+vm=picoruby
+core=0
+build_git=abc1234
+build_id=abcdef1234
+uptime_ms=184223
+exc_return=0xfffffff9
+active_sp=msp
+r0=0x00000000 r1=0x20010000 r2=0x00000004 r3=0x00000000
+r12=0x00000000 lr=0x10000045 pc=0x10000022 xpsr=0x21000000
+msp=0x20041e28 psp=0x00000000
+hfsr=0x40000000 cfsr=0x00080000 mmfar=0x00000000 bfar=0x40000000 shcsr=0x00070000
+ruby_file=/home/app.rb
+ruby_line=42
+ruby_method=Sensor#read
+ruby_irep=0x20031cc0 ruby_pc=17 ruby_ci=0x20041d90
+heap_total=196608 heap_free=18432 heap_min_free=12288 largest_free=8192 gc_count=14 last_gc_ms=183920 alloc_fail_count=0
+stack_base=0x20041e28 stack_words=12
+stack[000]=0x00000000 stack[001]=0x20010000 stack[002]=0x00000004 stack[003]=0x00000000
+stack[004]=0x00000000 stack[005]=0x10000045 stack[006]=0x10000022 stack[007]=0x21000000
+stack[008]=0x20032000 stack[009]=0x10000069 stack[010]=0x20031cc0 stack[011]=0x10000089
+unknown_key=kept
+---PICORUBY-FAULT-V1-END---
+after...
